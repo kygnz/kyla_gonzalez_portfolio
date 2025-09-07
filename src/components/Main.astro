@@ -1,0 +1,104 @@
+---
+import H1 from '../components/H1.astro';
+import H2 from '../components/H2.astro';
+---
+
+<!-- this component wraps everything that we have in main
+  -->
+
+
+  <!-- <main class="px-14 max-w-4xl mx-auto w-full max-sm: px-5 justify-items-center">
+        <slot/>
+  </main> -->
+
+
+  <!-- <main class="bg-[#b1b1b1]">
+
+  </main> -->
+
+<section id="hero" class="min-h-full grid place-items-center px-6 mt-[-3.5rem]  text-[#22337c]">
+  <!-- <div class="text-center max-w-2xl"> 
+    <h1 class="text-4xl md:text-5xl font-bold tracking-tight">
+      Kyla Gonzalez
+    </h1>
+    <p class="mt-4 text-lg text-slate-600">
+      Computer Science Student, Aspiring Web Developer
+    </p>
+    <a href="#contact" class="mt-6 inline-block rounded-lg border border-black px-4 py-2">
+      Resume
+    </a>
+  </div> -->
+
+      <!-- <div class="flex gap-8">
+            <img 
+                  src="/images/fred_bear.jpg"
+                  alt="rhythm nation logo"
+                  class="w-20 h-20 rounded-4xl"
+            /> 
+            <div class="flex-1 flex flex-col gap-1">
+                  <h1 class="text-3xl md:text-3xl font-bold leading-tight tracking-tight">Kyla Gonzalez</h1>
+                  <p class="mt-4 text-lg text-slate-600 leading-snug">
+                        Computer Science Student, Aspiring Web Developer
+                  </p>
+                  <a href="#contact" class="mt-6 inline-block rounded-lg border border-black px-4 py-2">
+                        Resume   
+                  </a>
+            </div>
+
+            
+      </div> -->
+
+
+
+
+      <div class="grid grid-cols-1 sm:grid-cols-[auto_1fr] items-start gap-6">
+  <!-- Left: image -->
+  <img src="/images/fred_bear.jpg" alt="Your portrait"
+       class="w-40 h-30 rounded-2xl object-cover shrink-0" />
+
+  <!-- Right: text + links (each link = its own row) -->
+  <div class="flex flex-col gap-2">
+    <h1 class="text-3xl font-bold leading-tight tracking-tight">Kyla Gonzalez</h1>
+    <p class="text-base text-slate-600 leading-snug">Aspiring web developer, computer science student</p>
+
+    <div class="flex gap-3 pt-2">
+      <a href="https://github.com/kygnz" target="_blank"
+         class="py-1 px-3 rounded-full border border-[#22337c] hover:bg-[#22337c] hover:text-white transition">
+        GitHub
+      </a>
+      <a href="https://linkedin.com/in/kylagnz15245" target="_blank"
+         class="py-1 px-3 rounded-full border border-[#22337c] hover:bg-[#22337c] hover:text-white transition">
+        LinkedIn
+      </a>
+      <a href="https://linkedin.com/in/yourname" target="_blank"
+         class="py-1 px-3 rounded-full border border-[#22337c] hover:bg-[#22337c] hover:text-white transition">
+        Resume
+      </a>
+    </div>
+  </div>
+</div>
+
+
+  
+</section>
+
+
+<!-- <style>
+
+.main {
+      min-height: 80vh;           
+      place-items: center;          
+      padding: 2rem;
+      background: #8da8c3;  
+      max-width: 56rem;
+      align-items: center;
+      margin-left: auto;     
+      margin-right: auto;
+
+}
+
+.content {
+      max-width: 48rem;
+      background: #caccce; 
+}
+</style> -->

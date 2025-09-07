@@ -1,0 +1,16 @@
+---
+type Props = {
+  text: string;
+};
+const { text } = Astro.props;
+---
+
+
+<h1 class="text-4xl text-blue-900 font-bold mb-5">{text}</h1>
+
+
+<style>
+    h1 {
+        font-family: 'Fraunces', serif;
+    }  
+</style>

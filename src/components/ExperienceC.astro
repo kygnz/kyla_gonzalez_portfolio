@@ -1,0 +1,33 @@
+
+<!-- const experiences = [
+
+
+] -->
+---
+import { experience } from "../assets/experience";
+---
+
+<section id="experience" class="mx-auto py-10 px-20 items-center max-w-4xl text-[#22337c]">
+    <h1 class="text-2xl py-7 font-bold">Work Experience</h1>
+
+    <div>
+        <ul>
+        {experience.map(experience => (
+        <li class="animate show">
+          <div class="font-semibold text-m">{experience.job_title}</div>
+          <div class="text-sm opacity-75">{experience.company}</div>
+          <div class="text-sm opacity-75">{experience.date}</div>
+
+          <article class="mt-4 space-y-1 pb-10">
+            {experience.description.map(line => (
+              <p>⚬ {line} </p>
+            ))}
+          </article>
+        </li>
+      ))}
+    </ul>
+    </div>
+
+  
+</section>
+

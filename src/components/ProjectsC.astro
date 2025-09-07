@@ -1,0 +1,57 @@
+
+
+
+---
+import { projects } from "../assets/projects";
+---
+
+<section id="projects" class="mx-auto py-10 px-20 items-center max-w-4xl text-[#22337c]">
+    <h1 class="text-2xl py-7 font-bold">Projects</h1>
+
+    <div>
+        <ul>
+        {projects.map(projects => (
+        <li class="animate show">
+          <div class="font-semibold text-m">{projects.project_title}</div>
+          <div class="text-sm opacity-75">{projects.date}</div>
+          <div class="text-sm opacity-75">{projects.skills}</div>
+
+          <article class="mt-4 space-y-1">
+            {projects.description.map(line => (
+              <p>⚬ {line} </p>
+            ))}
+          </article>
+
+          <div class="text-sm opacity-75 pb-10 pt-3 flex gap-3 ">
+                {projects.link && (
+                <a
+                href={projects.link}
+                target="_blank"
+                rel="noopener"
+                class="py-1 px-3 rounded-full border border-[#22337c] hover:bg-[#22337c] hover:text-white transition"
+                >
+                View Project on GitHub
+                </a>
+            )}
+            
+            
+
+            {projects.link_devpost && (
+                <a
+                href={projects.link_devpost}
+                target="_blank"
+                rel="noopener"
+                class="py-1 px-3 rounded-full border border-[#22337c] hover:bg-[#22337c] hover:text-white transition"
+                >
+                View Project on DevPost
+                </a>
+            )}
+            
+            </div>
+        </li>
+      ))}
+    </ul>
+    </div>
+
+  
+</section>

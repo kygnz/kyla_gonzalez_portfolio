@@ -1,11 +1,46 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Header from "../components/Header.astro";
+// import H1 from '../components/H1.astro';
+// import H2 from '../components/H2.astro';
+import Main from '../components/Main.astro';
+import Footer from '../components/Footer.astro';
 ---
 
-<Layout>
-	<Welcome />
+<!-- 
+<Layout title="Kyla | Home" description="Welcome to my web address">
+	<Main>
+-->
+
+<!--
+		<div class="flex gap-6">
+			 <img 
+			src="/images/fred_bear.jpg"
+			alt="rhythm nation logo"
+			class="w-40 h-40 rounded-4xl"
+			/> -->
+
+			<!-- 
+			<div class="flex flex-col">
+				<H1 text="Hi, i'm Kyla" />
+				<H2 text="a computer science student interested in web development" />
+			</div>
+		</div>
+
+		<div>
+			<hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700" />
+		</div>
+		 
+
+	</Main>
+</Layout> 
+-->
+
+
+<Layout title="Home">
+  <Fragment slot="header"><Header /></Fragment>
+
+  <Main />
+
+  <Fragment slot="footer"><Footer /></Fragment>
 </Layout>
