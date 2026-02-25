@@ -53,13 +53,15 @@ import H2 from '../components/H2.astro';
 
       <div class="grid grid-cols-1 sm:grid-cols-[auto_1fr] items-start gap-6">
   <!-- Left: image -->
-  <img src="/images/fred_bear.jpg" alt="Your portrait"
-       class="w-40 h-30 rounded-2xl object-cover shrink-0" />
+   <div class="w-30 h-30 rounded-2xl object-cover overflow-hidden">
+      <img src="/images/profile_photo.jpg" alt="Your portrait"
+       class=" object-[55%_30%] scale-115" />
+   </div>
 
   <!-- Right: text + links (each link = its own row) -->
   <div class="flex flex-col gap-2">
     <h1 class="text-3xl font-bold leading-tight tracking-tight">Kyla Gonzalez</h1>
-    <p class="text-base text-slate-600 leading-snug">Aspiring web developer, computer science student</p>
+    <p class="text-base text-slate-600 leading-snug">Web developer</p>
 
     <div class="flex gap-3 pt-2">
       <a href="https://github.com/kygnz" target="_blank"
@@ -70,7 +72,7 @@ import H2 from '../components/H2.astro';
          class="py-1 px-3 rounded-full border border-[#22337c] hover:bg-[#22337c] hover:text-white transition">
         LinkedIn
       </a>
-      <a href="https://linkedin.com/in/yourname" target="_blank"
+      <a href="https://linkedin.com/in/kylagnz15245" target="_blank"
          class="py-1 px-3 rounded-full border border-[#22337c] hover:bg-[#22337c] hover:text-white transition">
         Resume
       </a>

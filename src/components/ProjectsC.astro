@@ -30,7 +30,7 @@ import { projects } from "../assets/projects";
                 rel="noopener"
                 class="py-1 px-3 rounded-full border border-[#22337c] hover:bg-[#22337c] hover:text-white transition"
                 >
-                View Project on GitHub
+                View GitHub
                 </a>
             )}
             
@@ -43,7 +43,18 @@ import { projects } from "../assets/projects";
                 rel="noopener"
                 class="py-1 px-3 rounded-full border border-[#22337c] hover:bg-[#22337c] hover:text-white transition"
                 >
-                View Project on DevPost
+                View DevPost
+                </a>
+            )}
+
+            {projects.link_website && (
+                <a
+                href={projects.link_website}
+                target="_blank"
+                rel="noopener"
+                class="py-1 px-3 rounded-full border border-[#22337c] hover:bg-[#22337c] hover:text-white transition"
+                >
+                View Website
                 </a>
             )}
             

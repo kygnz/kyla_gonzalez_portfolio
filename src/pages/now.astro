@@ -1,0 +1,15 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from "../components/Header.astro";
+import Nowpage from '../components/Now.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Nowpage">
+  <Fragment slot="header"><Header /></Fragment>
+
+  <Nowpage />
+
+
+  <Fragment slot="footer"><Footer /></Fragment>
+</Layout>
